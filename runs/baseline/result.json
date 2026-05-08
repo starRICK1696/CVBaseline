@@ -1,10 +1,10 @@
 {
-  "best_val_accuracy": 0.5518532043089283,
-  "final_val_accuracy": 0.5518532043089283,
-  "final_val_f1": 0.5334682767504386,
-  "final_val_loss": 1.1526355406370437,
-  "accuracy_gap": 0.4825761427550934,
-  "epochs_trained": 1,
+  "best_val_accuracy": 0.678108453532956,
+  "final_val_accuracy": 0.678108453532956,
+  "final_val_f1": 0.6725842706246024,
+  "final_val_loss": 0.8688135224688504,
+  "accuracy_gap": 0.3119663196308844,
+  "epochs_trained": 15,
   "seed": 42,
-  "timestamp": "2026-03-20T04:17:19.057869"
+  "timestamp": "2026-05-08T02:32:42.876854"
 }

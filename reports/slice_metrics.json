@@ -1,0 +1,104 @@
+{
+  "by_race": {
+    "White": {
+      "count": 1550,
+      "accuracy": 0.7825806451612903,
+      "avg_confidence": 0.7550160884857178,
+      "correct": 1213,
+      "incorrect": 337
+    },
+    "Black": {
+      "count": 1516,
+      "accuracy": 0.6774406332453826,
+      "avg_confidence": 0.7372947931289673,
+      "correct": 1027,
+      "incorrect": 489
+    },
+    "Indian": {
+      "count": 1556,
+      "accuracy": 0.8406169665809768,
+      "avg_confidence": 0.8578500747680664,
+      "correct": 1308,
+      "incorrect": 248
+    },
+    "East Asian": {
+      "count": 2085,
+      "accuracy": 0.7194244604316546,
+      "avg_confidence": 0.7555310130119324,
+      "correct": 1500,
+      "incorrect": 585
+    },
+    "Southeast Asian": {
+      "count": 1209,
+      "accuracy": 0.5682382133995038,
+      "avg_confidence": 0.6407153606414795,
+      "correct": 687,
+      "incorrect": 522
+    },
+    "Middle Eastern": {
+      "count": 1623,
+      "accuracy": 0.5286506469500925,
+      "avg_confidence": 0.5963128209114075,
+      "correct": 858,
+      "incorrect": 765
+    },
+    "Latino": {
+      "count": 1415,
+      "accuracy": 0.5901060070671378,
+      "avg_confidence": 0.688319981098175,
+      "correct": 835,
+      "incorrect": 580
+    }
+  },
+  "by_gender": {
+    "Male": {
+      "count": 5792,
+      "accuracy": 0.6714433701657458
+    },
+    "Female": {
+      "count": 5162,
+      "accuracy": 0.6855869817900039
+    }
+  },
+  "by_age": {
+    "young": {
+      "count": 2736,
+      "accuracy": 0.6915204678362573
+    },
+    "adult": {
+      "count": 6983,
+      "accuracy": 0.6769296863812115
+    },
+    "senior": {
+      "count": 1235,
+      "accuracy": 0.6550607287449393
+    }
+  },
+  "by_confidence": {
+    "very_low": {
+      "count": 111,
+      "accuracy": 0.25225225225225223,
+      "confidence_range": "0.0-0.3"
+    },
+    "low": {
+      "count": 1966,
+      "accuracy": 0.37029501525940994,
+      "confidence_range": "0.3-0.5"
+    },
+    "medium": {
+      "count": 2874,
+      "accuracy": 0.5626304801670147,
+      "confidence_range": "0.5-0.7"
+    },
+    "high": {
+      "count": 2853,
+      "accuracy": 0.7343147563967753,
+      "confidence_range": "0.7-0.9"
+    },
+    "very_high": {
+      "count": 3150,
+      "accuracy": 0.9396825396825397,
+      "confidence_range": "0.9-1.0"
+    }
+  }
+}

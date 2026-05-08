@@ -59,7 +59,7 @@ def get_predictions_with_metadata(
     all_labels = []
     all_probs = []
     all_metadata = []
-    
+
     with torch.no_grad():
         for images, labels, metadata in tqdm(data_loader, desc="Getting predictions"):
             images = images.to(device)
@@ -70,7 +70,11 @@ def get_predictions_with_metadata(
             all_preds.extend(predicted.cpu().numpy())
             all_labels.extend(labels.numpy())
             all_probs.extend(probs.cpu().numpy())
-            all_metadata.extend(metadata)
+
+            batch_size = len(labels)
+            for i in range(batch_size):
+                sample_meta = {k: metadata[k][i] for k in metadata}
+                all_metadata.append(sample_meta)
     
     return (
         np.array(all_preds),
@@ -99,7 +103,6 @@ def categorize_errors(
     }
     
     confidences = np.max(probabilities, axis=1)
-    
     for i in range(len(predictions)):
         sample = {
             'index': metadata[i]['index'],
@@ -441,9 +444,9 @@ def run_error_analysis(config: Dict, args: argparse.Namespace):
     
     # Save sample error cases (indices only, for reference)
     error_case_samples = {
-        'high_confidence_errors': [e['index'] for e in error_categories['high_confidence_errors'][:50]],
-        'low_confidence_errors': [e['index'] for e in error_categories['low_confidence_errors'][:50]],
-        'boundary_cases': [e['index'] for e in error_categories['boundary_cases'][:50]]
+        'high_confidence_errors': [int(e['index']) for e in error_categories['high_confidence_errors'][:50]],
+        'low_confidence_errors': [int(e['index']) for e in error_categories['low_confidence_errors'][:50]],
+        'boundary_cases': [int(e['index']) for e in error_categories['boundary_cases'][:50]]
     }
     
     with open(reports_dir / 'error_case_indices.json', 'w') as f:

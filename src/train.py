@@ -458,6 +458,7 @@ def train(config: Dict, args: argparse.Namespace):
 
 
 def main():
+    print(1)
     """Main entry point."""
     parser = argparse.ArgumentParser(description='Train race classification model')
     parser.add_argument('--config', type=str, default='configs/baseline.yaml',

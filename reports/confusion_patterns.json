@@ -1,0 +1,219 @@
+{
+  "White": {
+    "total": 1550,
+    "correct": 1213,
+    "accuracy": 0.7825806451612903,
+    "confused_with": {
+      "Latino": {
+        "count": 240,
+        "rate": 0.15483870967741936
+      },
+      "East Asian": {
+        "count": 39,
+        "rate": 0.025161290322580646
+      },
+      "Middle Eastern": {
+        "count": 29,
+        "rate": 0.01870967741935484
+      },
+      "Black": {
+        "count": 10,
+        "rate": 0.0064516129032258064
+      },
+      "Indian": {
+        "count": 10,
+        "rate": 0.0064516129032258064
+      },
+      "Southeast Asian": {
+        "count": 9,
+        "rate": 0.005806451612903226
+      }
+    }
+  },
+  "Black": {
+    "total": 1516,
+    "correct": 1027,
+    "accuracy": 0.6774406332453826,
+    "confused_with": {
+      "Middle Eastern": {
+        "count": 165,
+        "rate": 0.10883905013192612
+      },
+      "Indian": {
+        "count": 112,
+        "rate": 0.07387862796833773
+      },
+      "Southeast Asian": {
+        "count": 95,
+        "rate": 0.06266490765171503
+      },
+      "Latino": {
+        "count": 56,
+        "rate": 0.036939313984168866
+      },
+      "East Asian": {
+        "count": 47,
+        "rate": 0.03100263852242744
+      },
+      "White": {
+        "count": 14,
+        "rate": 0.009234828496042216
+      }
+    }
+  },
+  "Indian": {
+    "total": 1556,
+    "correct": 1308,
+    "accuracy": 0.8406169665809768,
+    "confused_with": {
+      "Middle Eastern": {
+        "count": 87,
+        "rate": 0.055912596401028275
+      },
+      "Black": {
+        "count": 75,
+        "rate": 0.04820051413881748
+      },
+      "Latino": {
+        "count": 48,
+        "rate": 0.030848329048843187
+      },
+      "East Asian": {
+        "count": 20,
+        "rate": 0.012853470437017995
+      },
+      "Southeast Asian": {
+        "count": 12,
+        "rate": 0.007712082262210797
+      },
+      "White": {
+        "count": 6,
+        "rate": 0.0038560411311053984
+      }
+    }
+  },
+  "East Asian": {
+    "total": 2085,
+    "correct": 1500,
+    "accuracy": 0.7194244604316546,
+    "confused_with": {
+      "Middle Eastern": {
+        "count": 256,
+        "rate": 0.12278177458033573
+      },
+      "Southeast Asian": {
+        "count": 202,
+        "rate": 0.09688249400479616
+      },
+      "White": {
+        "count": 65,
+        "rate": 0.03117505995203837
+      },
+      "Black": {
+        "count": 27,
+        "rate": 0.012949640287769784
+      },
+      "Indian": {
+        "count": 18,
+        "rate": 0.008633093525179856
+      },
+      "Latino": {
+        "count": 17,
+        "rate": 0.00815347721822542
+      }
+    }
+  },
+  "Southeast Asian": {
+    "total": 1209,
+    "correct": 687,
+    "accuracy": 0.5682382133995038,
+    "confused_with": {
+      "East Asian": {
+        "count": 238,
+        "rate": 0.1968569065343259
+      },
+      "Middle Eastern": {
+        "count": 182,
+        "rate": 0.15053763440860216
+      },
+      "Black": {
+        "count": 71,
+        "rate": 0.058726220016542596
+      },
+      "White": {
+        "count": 16,
+        "rate": 0.013234077750206782
+      },
+      "Indian": {
+        "count": 9,
+        "rate": 0.007444168734491315
+      },
+      "Latino": {
+        "count": 6,
+        "rate": 0.004962779156327543
+      }
+    }
+  },
+  "Middle Eastern": {
+    "total": 1623,
+    "correct": 858,
+    "accuracy": 0.5286506469500925,
+    "confused_with": {
+      "East Asian": {
+        "count": 230,
+        "rate": 0.14171287738755392
+      },
+      "Black": {
+        "count": 160,
+        "rate": 0.09858287122612445
+      },
+      "Southeast Asian": {
+        "count": 147,
+        "rate": 0.09057301293900184
+      },
+      "Latino": {
+        "count": 95,
+        "rate": 0.0585335797905114
+      },
+      "Indian": {
+        "count": 79,
+        "rate": 0.04867529266789895
+      },
+      "White": {
+        "count": 54,
+        "rate": 0.033271719038817
+      }
+    }
+  },
+  "Latino": {
+    "total": 1415,
+    "correct": 835,
+    "accuracy": 0.5901060070671378,
+    "confused_with": {
+      "White": {
+        "count": 360,
+        "rate": 0.254416961130742
+      },
+      "Middle Eastern": {
+        "count": 98,
+        "rate": 0.06925795053003533
+      },
+      "Black": {
+        "count": 47,
+        "rate": 0.033215547703180213
+      },
+      "Indian": {
+        "count": 41,
+        "rate": 0.028975265017667843
+      },
+      "East Asian": {
+        "count": 23,
+        "rate": 0.01625441696113074
+      },
+      "Southeast Asian": {
+        "count": 11,
+        "rate": 0.0077738515901060075
+      }
+    }
+  }
+}

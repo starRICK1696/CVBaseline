@@ -1,0 +1,9 @@
+{
+  "total_samples": 10954,
+  "correct": 7428,
+  "incorrect": 3526,
+  "high_confidence_errors": 948,
+  "low_confidence_errors": 522,
+  "boundary_cases": 1382,
+  "error_rate": 0.321891546467044
+}

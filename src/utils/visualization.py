@@ -219,20 +219,19 @@ def plot_reliability_diagram(
     
     bin_data = calibration_data['bin_data']
     
-    # Extract data for plotting
     confidences = []
     accuracies = []
-    counts = []
-    
+    counts_all = []   # <-- will have length = number of bins
+
     for bd in bin_data:
-        if bd['avg_confidence'] is not None:
+        counts_all.append(bd['count'])   # Append count for every bin
+        if bd['avg_confidence'] is not None:   # Only non-empty bins for these arrays
             confidences.append(bd['avg_confidence'])
             accuracies.append(bd['avg_accuracy'])
-            counts.append(bd['count'])
-    
+
     confidences = np.array(confidences)
     accuracies = np.array(accuracies)
-    counts = np.array(counts)
+    counts_all = np.array(counts_all)
     
     # Plot reliability diagram
     ax1.bar(confidences, accuracies, width=0.08, alpha=0.7, 
@@ -248,7 +247,7 @@ def plot_reliability_diagram(
     
     # Plot histogram of predictions
     bin_edges = np.linspace(0, 1, len(bin_data) + 1)
-    ax2.bar(bin_edges[:-1], counts, width=1/len(bin_data), 
+    ax2.bar(bin_edges[:-1], counts_all, width=1/len(bin_data), 
             align='edge', alpha=0.7, edgecolor='black')
     ax2.set_xlim(0, 1)
     ax2.set_xlabel('Confidence')

@@ -1,0 +1,62 @@
+[
+  {
+    "slice_type": "by_confidence",
+    "slice_name": "very_low",
+    "accuracy": 0.25225225225225223,
+    "count": 111
+  },
+  {
+    "slice_type": "by_confidence",
+    "slice_name": "low",
+    "accuracy": 0.37029501525940994,
+    "count": 1966
+  },
+  {
+    "slice_type": "by_race",
+    "slice_name": "Middle Eastern",
+    "accuracy": 0.5286506469500925,
+    "count": 1623
+  },
+  {
+    "slice_type": "by_confidence",
+    "slice_name": "medium",
+    "accuracy": 0.5626304801670147,
+    "count": 2874
+  },
+  {
+    "slice_type": "by_race",
+    "slice_name": "Southeast Asian",
+    "accuracy": 0.5682382133995038,
+    "count": 1209
+  },
+  {
+    "slice_type": "by_race",
+    "slice_name": "Latino",
+    "accuracy": 0.5901060070671378,
+    "count": 1415
+  },
+  {
+    "slice_type": "by_age",
+    "slice_name": "senior",
+    "accuracy": 0.6550607287449393,
+    "count": 1235
+  },
+  {
+    "slice_type": "by_gender",
+    "slice_name": "Male",
+    "accuracy": 0.6714433701657458,
+    "count": 5792
+  },
+  {
+    "slice_type": "by_age",
+    "slice_name": "adult",
+    "accuracy": 0.6769296863812115,
+    "count": 6983
+  },
+  {
+    "slice_type": "by_race",
+    "slice_name": "Black",
+    "accuracy": 0.6774406332453826,
+    "count": 1516
+  }
+]
